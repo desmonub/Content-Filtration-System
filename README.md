@@ -1,25 +1,20 @@
 # Content Filtration System
 
-This project is a **Content Filtration System** built to analyze and flag explicit content from user input. The system is designed to ensure that content remains appropriate and safe for all users. It leverages modern techniques to filter and classify text, providing a 'yes' or 'no' output based on the content's nature.
+A small React app that checks a piece of text for profanity. You type something, press Check Content, and it answers yes or no. It was our team project for Smart India Hackathon 2024.
 
-## Features
+The check is the word list in the [bad-words](https://www.npmjs.com/package/bad-words) package, so it catches listed English words and nothing about meaning or context.
 
-- **Real-time Content Analysis**: Automatically filters and flags explicit content as the user types.
-- **Customizable Filtration Rules**: Easily modify the filtration logic to suit different needs.
-- **Interactive Testing**: Includes a suite of tests to ensure the filtration logic performs accurately.
-- **Optimized for Performance**: Production builds are minified and optimized for speed and efficiency.
-- **Flexible Deployment**: Easily deployable to various environments with pre-configured build scripts.
-
-## Getting Started
-
-To get started with the project, clone the repository and install the dependencies:
+## Run it
 
 ```bash
 git clone https://github.com/desmonub/Content-Filtration-System.git
-cd content-filtration-system
-npm install
+cd Content-Filtration-System
+npm ci
+npm start
 ```
 
-## Contributing
+`npm test` runs one test, which checks that the page renders. `npm run build` makes a production build. The app runs entirely in the browser.
 
-Contributions are welcome! If you have ideas for improving the system or find any issues, please open an issue or submit a pull request.
+## Changing what it flags
+
+The filter is created in `src/App.js`. bad-words has `addWords` and `removeWords` for adjusting the list.
