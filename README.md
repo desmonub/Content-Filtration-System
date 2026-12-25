@@ -15,7 +15,7 @@ This project is a **Content Filtration System** built to analyze and flag explic
 To get started with the project, clone the repository and install the dependencies:
 
 ```bash
-git clone https://github.com/yourusername/content-filtration-system.git
+git clone https://github.com/desmonub/Content-Filtration-System.git
 cd content-filtration-system
 npm install
 ```
